@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: twitter-config
+  namespace: twitter-backend
+data:
+  NODE_ENV: "production"
+  LOG_LEVEL: "info"
+  POSTGRES_HOST: "postgres-service"
+  POSTGRES_PORT: "5432"
+  POSTGRES_DB: "twitter_social"
+  REDIS_URL: "redis://redis-service:6379"
+  MONGODB_URI: "mongodb://mongodb-service:27017/twitter_analytics"
+  RABBITMQ_URL: "amqp://rabbitmq-service:5672"
+  KAFKA_BROKERS: "kafka-service:9092"
+  METRICS_PORT: "9090"

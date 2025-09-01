@@ -1,0 +1,42 @@
+{
+  "name": "twitter-backend-system",
+  "version": "1.0.0",
+  "description": "Comprehensive Twitter-like social media platform backend",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/gateway/index.js",
+    "dev": "node --watch src/gateway/index.js",
+    "start:user": "node src/services/user/index.js",
+    "start:tweet": "node src/services/tweet/index.js",
+    "start:timeline": "node src/services/timeline/index.js",
+    "start:notification": "node src/services/notification/index.js",
+    "start:analytics": "node src/services/analytics/index.js",
+    "start:media": "node src/services/media/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "dotenv": "^16.3.1",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3",
+    "joi": "^17.11.0",
+    "winston": "^3.11.0",
+    "amqplib": "^0.10.3",
+    "kafkajs": "^2.2.4",
+    "ioredis": "^5.3.2",
+    "mongoose": "^8.0.3",
+    "pg": "^8.11.3",
+    "@grpc/grpc-js": "^1.9.14",
+    "@grpc/proto-loader": "^0.7.10",
+    "apollo-server-express": "^3.12.1",
+    "graphql": "^16.8.1",
+    "uuid": "^9.0.1",
+    "axios": "^1.6.2",
+    "node-cron": "^3.0.3",
+    "rate-limiter-flexible": "^4.0.1",
+    "opossum": "^8.0.1"
+  }
+}
